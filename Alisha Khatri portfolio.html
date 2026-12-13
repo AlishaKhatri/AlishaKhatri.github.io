@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alisha Khatri portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a data analytics student. It shows an About Me section, featured projects with code and test results, a categorized skills list, experience highlights and contact links. Clean white page with emerald and pink color blocks and an illustrated delivery route diagram, like a developer portfolio or personal resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#04140d);--ink:light-dark(#0b0f0d,#e8f4ee);--soft:light-dark(#4a5550,#a9c2b6);--em:#00a86b;--emd:light-dark(#007a4e,#3fd39a);--pink:light-dark(#ffd6e0,#3a1d26);--line:light-dark(#e3e8e5,#173226);--card:light-dark(#f6faf8,#0a2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:18px}
+a{color:var(--emd)}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,button:focus-visible{outline:3px solid var(--em);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+nav b{font-size:18px;font-weight:800}
+nav .links{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav .links a{color:var(--ink);text-decoration:none;font-weight:500;padding:8px 0}
+nav .links a:hover{color:var(--emd)}
+</style>
+<nav><div class="wrap"><b>Alisha Khatri</b><div class="links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--em);color:#04140d}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:700;margin:12px 0 16px}
+.hero p{max-width:60ch;margin:0 0 22px}
+.hero .btn{border-color:#04140d;color:#04140d}
+.hero .btn.main{background:#04140d;color:#fff}
+.hero .row{display:flex;flex-wrap:wrap;gap:10px}
+.art{background:#ffd6e0;border-radius:24px;padding:10px;box-shadow:0 18px 0 -8px rgba(4,20,13,.25)}
+.art svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero band" id="about">
+<div class="wrap">
+<div>
+<h1>Alisha Khatri</h1>
+<div class="role">Data analytics student who turns messy problems into clear, efficient answers</div>
+<p>I'm finishing a B.S. in Data Analytics at Walsh University (GPA 3.83), with minors in Economics and Government &amp; Foreign Affairs. I've used data and automation at the United Nations, a city government, a manufacturer and a museum, and I'm now building my algorithms and Python skills. I like problems where finding the right insight saves real time, money or miles.</p>
+<div class="row"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a></div>
+</div>
+<figure class="art" style="margin:0">
+<svg viewBox="0 0 600 400" role="img" aria-label="Delivery route diagram: depot at mile 0, packages at miles 2, 3, 10 and 11, trip 1 drives 6 miles and trip 2 drives 22 miles, total 28 miles">
+<rect x="0" y="250" width="600" height="150" fill="#f7b9c8"/>
+<rect x="0" y="268" width="600" height="54" fill="#1d2b24"/>
+<rect x="0" y="268" width="600" height="6" fill="#0b130f"/>
+<g fill="#ffd6e0">
+<rect x="20" y="293" width="30" height="4" rx="2"/><rect x="90" y="293" width="30" height="4" rx="2"/><rect x="160" y="293" width="30" height="4" rx="2"/><rect x="230" y="293" width="30" height="4" rx="2"/><rect x="300" y="293" width="30" height="4" rx="2"/><rect x="370" y="293" width="30" height="4" rx="2"/><rect x="440" y="293" width="30" height="4" rx="2"/><rect x="510" y="293" width="30" height="4" rx="2"/>
+</g>
+<!-- depot -->
+<rect x="24" y="186" width="72" height="82" fill="#00a86b"/>
+<rect x="24" y="186" width="20" height="82" fill="#007a4e"/>
+<polygon points="16,190 60,160 104,190" fill="#04140d"/>
+<rect x="50" y="222" width="28" height="46" fill="#04140d"/>
+<text x="60" y="152" text-anchor="middle" font-size="15" font-weight="800" fill="#04140d" font-family="Schibsted Grotesk, sans-serif">Depot · mile 0</text>
+<!-- trip arcs: x = 60 + mile*45 -->
+<path d="M60 180 Q 127 70 195 236" fill="none" stroke="#04140d" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/>
+<path d="M60 176 Q 307 -40 555 236" fill="none" stroke="#00a86b" stroke-width="5" stroke-linecap="round"/>
+<text x="122" y="104" text-anchor="middle" font-size="15" font-weight="700" fill="#04140d" font-family="Schibsted Grotesk, sans-serif">Trip 1 · 6 mi</text>
+<text x="400" y="66" text-anchor="middle" font-size="15" font-weight="700" fill="#007a4e" font-family="Schibsted Grotesk, sans-serif">Trip 2 · 22 mi</text>
+<!-- packages -->
+<g font-family="Schibsted Grotesk, sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#04140d">
+<rect x="136" y="238" width="28" height="28" rx="3" fill="#c98b3c"/><rect x="136" y="238" width="28" height="9" fill="#a8702c"/><rect x="147" y="238" width="6" height="28" fill="#e8c58f"/><text x="150" y="350">mi 2</text>
+<rect x="181" y="238" width="28" height="28" rx="3" fill="#c98b3c"/><rect x="181" y="238" width="28" height="9" fill="#a8702c"/><rect x="192" y="238" width="6" height="28" fill="#e8c58f"/><text x="195" y="350">mi 3</text>
+<rect x="496" y="238" width="28" height="28" rx="3" fill="#c98b3c"/><rect x="496" y="238" width="28" height="9" fill="#a8702c"/><rect x="507" y="238" width="6" height="28" fill="#e8c58f"/><text x="510" y="350">mi 10</text>
+<rect x="541" y="238" width="28" height="28" rx="3" fill="#c98b3c"/><rect x="541" y="238" width="28" height="9" fill="#a8702c"/><rect x="552" y="238" width="6" height="28" fill="#e8c58f"/><text x="555" y="350">mi 11</text>
+</g>
+<!-- truck -->
+<g transform="translate(300 262)">
+<ellipse cx="38" cy="40" rx="44" ry="5" fill="#0b130f" opacity=".5"/>
+<rect x="0" y="0" width="54" height="34" rx="3" fill="#ffffff"/>
+<rect x="0" y="0" width="54" height="8" fill="#e3e8e5"/>
+<path d="M54 10 h16 l10 12 v12 h-26z" fill="#00a86b"/>
+<rect x="58" y="13" width="11" height="8" fill="#bfe9d6"/>
+<circle cx="16" cy="36" r="7" fill="#0b130f"/><circle cx="16" cy="36" r="3" fill="#9aa"/>
+<circle cx="64" cy="36" r="7" fill="#0b130f"/><circle cx="64" cy="36" r="3" fill="#9aa"/>
+</g>
+<rect x="196" y="364" width="208" height="30" rx="15" fill="#04140d"/>
+<text x="300" y="384" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff" font-family="Schibsted Grotesk, sans-serif">Total: 28 miles, k = 2</text>
+</svg>
+</figure>
+</div>
+</header>
+
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
+.tag{display:inline-block;background:var(--pink);color:var(--ink);font-weight:700;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:12px}
+.feat h3{font-size:clamp(26px,3vw,34px);font-weight:800;margin-bottom:12px}
+.feat p{margin:0 0 14px;max-width:65ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px;padding:0;list-style:none}
+.chips li{border:1.5px solid var(--line);border-radius:8px;padding:4px 10px;font-size:14px;font-weight:500}
+.steps{display:grid;gap:10px;margin:18px 0}
+.step{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.bar{height:30px;border-radius:6px;background:var(--line);position:relative}
+.bar span{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;display:flex;align-items:center;padding-left:10px;white-space:nowrap}
+.bar.win span{background:var(--em);color:#04140d}
+.code{background:#04140d;color:#d8f3e6;border-radius:16px;overflow:hidden}
+.code .top{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;background:#0c2a1e;font-size:14px;font-weight:700}
+.code button{min-height:40px;padding:6px 16px;border-radius:999px;border:0;background:var(--em);color:#04140d;font:700 14px "Schibsted Grotesk",sans-serif;cursor:pointer}
+.code pre{margin:0;padding:16px;font:13.5px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.tests{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.tests div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14px}
+.tests b{display:block;font-size:22px;color:var(--emd)}
+@media(max-width:900px){.feat{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="projects">
+<div class="wrap">
+<h2>Projects</h2>
+<div class="feat">
+<div>
+<span class="tag">Featured · Final technical interview</span>
+<h3>Delivery Route Optimizer</h3>
+<p>A driver has to deliver packages along a straight highway, but the truck holds only k packages per trip and every trip starts and ends at the depot. The goal is to deliver everything with the fewest total miles.</p>
+<p>The key insight is that a trip always costs twice its farthest stop, because every closer stop is on the way. So the best plan sends full trucks to the farthest packages first. Before coding, I compared three approaches and chose the greedy one, then built it in Python and explained my reasoning in a recorded live technical interview.</p>
+<p>It connects to my work in operations: at Life Wear Technologies I cut a 6-hour pricing process to 1 hour, and this problem uses the same habit of finding the one insight that removes wasted effort.</p>
+<div class="steps" aria-label="Approach comparison">
+<div class="step"><span>Brute force</span><div class="bar"><span style="width:100%">Exponential: tries every grouping</span></div></div>
+<div class="step"><span>Dynamic programming</span><div class="bar"><span style="width:62%">O(n × k)</span></div></div>
+<div class="step"><span>Greedy (chosen)</span><div class="bar win"><span style="width:38%">O(n log n)</span></div></div>
+</div>
+<ul class="chips"><li>Python</li><li>Greedy algorithms</li><li>Dynamic programming</li><li>Sorting</li><li>Big O analysis</li><li>Test case design</li></ul>
+<a class="btn main" href="https://leetcode.com/playground/4SDAYsUw">View the code on LeetCode Playground</a>
+</div>
+<div>
+<div class="code">
+<div class="top"><span>delivery_route.py</span><button id="copy" type="button">Copy</button></div>
+<pre id="src">def min_delivery_distance(locations, k):
+    if k &lt;= 0:
+        raise ValueError("k must be at least 1")
+    if not locations:
+        return 0
+
+    # Farthest packages first; each group of k is one trip
+    farthest_first = sorted(locations, reverse=True)
+    total_miles = 0
+    for trip_start in range(0, len(farthest_first), k):
+        # A trip costs out-and-back to its farthest stop
+        total_miles += 2 * farthest_first[trip_start]
+    return total_miles</pre>
+</div>
+<div class="tests" aria-label="Test results">
+<div>[2, 3, 10, 11], k=2<b>28</b>normal</div>
+<div>[1, 2, 3, 4, 5], k=3<b>14</b>normal</div>
+<div>[], k=2<b>0</b>edge: empty</div>
+<div>[7, 3, 9], k=5<b>18</b>edge: k &gt; n</div>
+<div>[1, 8, 2, 9, 3, 7], k=2<b>36</b>unsorted</div>
+<div>[4, 4, 4, 4], k=2<b>16</b>duplicates</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.more{background:var(--pink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.proj{background:var(--bg);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.proj h3{font-size:22px;font-weight:800}
+.proj p{margin:0}
+.proj .meta{font-size:14px;color:var(--soft);font-weight:500}
+.proj .big{font-size:34px;font-weight:800;color:var(--emd);line-height:1}
+</style>
+<section class="band more">
+<div class="wrap">
+<h2>More projects</h2>
+<div class="grid">
+<article class="proj"><span class="meta">PostgreSQL · joins, CTEs, window functions</span><h3>Sales analysis in SQL</h3><div class="big">96.5%</div><p>Modeled $29.4M in sales and found that bikes made up 96.5% of revenue, a concentration risk. Segmented 18,484 customers on spend and tenure to pinpoint 1,653 VIP customers for retention.</p></article>
+<article class="proj"><span class="meta">Python, FRED and BLS data, Claude AI</span><h3>Regional Economic Index</h3><div class="big">6 states</div><p>Research fellowship building a monthly gauge of economic health for the Dean, integrating 8+ public data sources with an automated monthly refresh and regression QA checks on a 500+ company subindex.</p></article>
+<article class="proj"><span class="meta">KEYENCE RPA · NetSuite Analytics</span><h3>Pricing process automation</h3><div class="big">6h → 1h</div><p>At Life Wear Technologies, automated a pricing process with RPA, reclaiming 130+ hours a year for 3 sales reps, and refined 5 NetSuite dashboards for revenue and profitability.</p></article>
+<article class="proj"><span class="meta">Claude, Copilot, Excel</span><h3>UN document review tracker</h3><div class="big">780+ docs</div><p>At the UN Office of Internal Oversight Services, partnered with a 4-person team on an AI-assisted tracker that saved 2 weeks of review and was adopted by the team.</p></article>
+</div>
+</div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px 32px}
+.skills h3{font-size:18px;font-weight:800;margin-bottom:10px;padding-bottom:8px;border-bottom:3px solid var(--em)}
+.skills ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.skills li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:5px 11px;font-size:15px}
+</style>
+<section class="band" id="skills">
+<div class="wrap">
+<h2>Technical skills</h2>
+<div class="skills" id="skillList"></div>
+</div>
+</section>
+
+<style>
+.exp{background:#04140d;color:#e8f4ee}
+.exp h2{color:#fff}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px 32px}
+.job{border-top:1px solid #1f4434;padding:14px 0}
+.job b{display:block;font-size:18px}
+.job span{color:#8fd9b8;font-size:14px;font-weight:500}
+.job p{margin:6px 0 0;color:#c4dccf;font-size:15.5px}
+.awards{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px}
+.awards div{background:#00a86b;color:#04140d;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}
+</style>
+<section class="band exp" id="experience">
+<div class="wrap">
+<h2>Experience</h2>
+<div class="jobs" id="jobs"></div>
+<div class="awards"><div>LaunchPad 2025 Pitch Competition Winner</div><div>Nepal-US AI Hackathon 2025 Best Innovation Award</div><div>Virginia M. Wagner Award 2025</div><div>Blouin Scholar, 1 of 18</div></div>
+</div>
+</section>
+
+<style>
+.contact{background:var(--em);color:#04140d}
+.contact .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.contact h2{margin:0 0 6px}
+.contact p{margin:0;font-size:18px}
+.contact .btn{border-color:#04140d;color:#04140d}
+.contact .btn.main{background:#04140d;color:#fff}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:center}
+</style>
+<section class="band contact" id="contact">
+<div class="wrap">
+<div><h2>Let's talk</h2><p>Email: alishakhatriny@gmail.com · Ashland, Ohio</p></div>
+<div class="row"><a class="btn main" href="mailto:alishakhatriny@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a><a class="btn" href="https://leetcode.com/playground/4SDAYsUw">Final project code</a></div>
+</div>
+</section>
+<footer>Alisha Khatri · B.S. Data Analytics, Walsh University, Dec 2026</footer>
+
+<script>
+{
+const skills=[
+["Languages",["Python","SQL (PostgreSQL)","R"]],
+["Python libraries",["pandas","scikit-learn","Prophet"]],
+["Data & BI",["Power BI","Tableau","Excel","NetSuite Analytics","Qualtrics"]],
+["AI & automation",["Claude","Copilot","LLMs","KEYENCE RPA"]],
+["Methods",["Algorithms & data structures","Greedy & dynamic programming","Regression","Time-series forecasting"]],
+["Ways of working",["Agile","Scrum","Notion"]]
+];
+document.getElementById('skillList').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('');
+const jobs=[
+["United Nations, Office of Internal Oversight Services","Programme Management Intern · Jun–Nov 2026","Condensed a 193-country evaluation to 74 countries and 46 indicators, setting the scope of the final UN report."],
+["Z2one AI","Policy & Outreach Fellow · Aug 2025–Nov 2026","Helped co-secure $50K in client funding by pitching RAG and LLM products to non-technical clients."],
+["City of North Canton","Administrative / Public Policy Intern · Oct–Dec 2025","Built a golf-cart recommendation from 10 years of injury data in Power BI that City Council used in negotiations."],
+["Life Wear Technologies","Data & Supply Chain Intern · May–Aug 2025","Cut a 6-hour pricing process to 1 hour with RPA automation, reclaiming 130+ hours a year."],
+["Nepali Leaders Network","Leadership Speaker Series Fellow · Dec 2025–May 2026","Grew event attendance 140% by acting on post-event feedback data."],
+["Massillon Museum","Data Analyst / Grant Reporting Intern · Jan–May 2025","Cut grant reporting time 30% with an interactive Excel dashboard."]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([o,r,d])=>`<div class="job"><b>${o}</b><span>${r}</span><p>${d}</p></div>`).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('src').textContent);btn.textContent='Copied'}catch(e){btn.textContent='Select and copy'}setTimeout(()=>btn.textContent='Copy',1800)});
+}
+</script>
+</body>
+</html>

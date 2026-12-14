@@ -55,7 +55,7 @@ nav .links a:hover{color:var(--emd)}
 <h1>Alisha Khatri</h1>
 <div class="role">Data analytics student who turns messy problems into clear, efficient answers</div>
 <p>I'm finishing a B.S. in Data Analytics at Walsh University (GPA 3.83), with minors in Economics and Government &amp; Foreign Affairs. I've used data and automation at the United Nations, a city government, a manufacturer and a museum, and I'm now building my algorithms and Python skills. I like problems where finding the right insight saves real time, money or miles.</p>
-<div class="row"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a></div>
+<div class="row"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a><a class="btn" href="https://github.com/AlishaKhatri">GitHub</a></div>
 </div>
 <figure class="art" style="margin:0">
 <svg viewBox="0 0 600 400" role="img" aria-label="Delivery route diagram: depot at mile 0, packages at miles 2, 3, 10 and 11, trip 1 drives 6 miles and trip 2 drives 22 miles, total 28 miles">
@@ -166,6 +166,57 @@ nav .links a:hover{color:var(--emd)}
 </div>
 </div>
 </div>
+<div class="feat" style="margin-top:clamp(40px,6vw,72px)">
+<div>
+<span class="tag">Final project · Data structures</span>
+<h3>Longest Substring Without Repeating Characters</h3>
+<p>LeetCode #3 (Medium). Given a string, find the length of the longest run of consecutive characters with no repeats. In "abcabcbb" the answer is 3, because of "abc".</p>
+<p>I used a sliding window with two pointers and a hash map that stores the last index where each character appeared. When the right pointer reaches a character already inside the window, the left pointer jumps straight past its old position, so every character is visited once.</p>
+<p>The trickiest case was "abba": the second "a" was last seen outside the current window, so the code has to make sure the left pointer never moves backward.</p>
+<div class="steps" aria-label="Approach comparison">
+<div class="step"><span>Brute force</span><div class="bar"><span style="width:100%">O(n²) or worse: checks every substring</span></div></div>
+<div class="step"><span>Set + window</span><div class="bar"><span style="width:58%">O(n), shrinks one step at a time</span></div></div>
+<div class="step"><span>Hash map + window (chosen)</span><div class="bar win"><span style="width:40%">O(n), jumps past repeats</span></div></div>
+</div>
+<figure style="margin:0 0 18px;background:var(--pink);border-radius:16px;padding:8px">
+<svg viewBox="0 0 560 250" role="img" aria-label="Sliding window over the string pwwkew: the window covers w, k, e at indexes 2 to 4, length 3, with last_seen p 0, w 2, k 3, e 4" style="display:block;width:100%;height:auto;font-family:Schibsted Grotesk,sans-serif">
+<text x="280" y="30" text-anchor="middle" font-size="17" font-weight="800" fill="var(--ink)">Sliding window on "pwwkew": best = 3 ("wke")</text>
+<rect x="190" y="62" width="250" height="80" rx="14" fill="none" stroke="#04140d" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="34" y="70" width="70" height="64" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><text x="69" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="var(--ink)">p</text><text x="69" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">0</text><rect x="116" y="70" width="70" height="64" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><text x="151" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="var(--ink)">w</text><text x="151" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">1</text><rect x="198" y="70" width="70" height="64" rx="10" fill="#00a86b" stroke="var(--line)" stroke-width="2"/><text x="233" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="#04140d">w</text><text x="233" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">2</text><rect x="280" y="70" width="70" height="64" rx="10" fill="#00a86b" stroke="var(--line)" stroke-width="2"/><text x="315" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="#04140d">k</text><text x="315" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">3</text><rect x="362" y="70" width="70" height="64" rx="10" fill="#00a86b" stroke="var(--line)" stroke-width="2"/><text x="397" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="#04140d">e</text><text x="397" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">4</text><rect x="444" y="70" width="70" height="64" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/><text x="479" y="113" text-anchor="middle" font-size="30" font-weight="800" fill="var(--ink)">w</text><text x="479" y="158" text-anchor="middle" font-size="14" fill="var(--soft)">5</text>
+<text x="233" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">left = 2</text>
+<text x="397" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="var(--ink)">right = 4</text>
+<rect x="34" y="182" width="492" height="48" rx="10" fill="#04140d"/>
+<text x="280" y="212" text-anchor="middle" font-size="15" font-weight="700" fill="#d8f3e6">last_seen = { p: 0, w: 2, k: 3, e: 4 }</text>
+</svg>
+</figure>
+<ul class="chips"><li>Python</li><li>Hash maps</li><li>Sliding window</li><li>Two pointers</li><li>Big O analysis</li><li>Edge-case testing</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn main" href="https://leetcode.com/playground/7YPfubPf">View the code on LeetCode Playground</a><a class="btn" href="https://leetcode.com/problems/longest-substring-without-repeating-characters/">Read the problem</a></div>
+</div>
+<div>
+<div class="code">
+<div class="top"><span>longest_substring.py</span><button id="copy2" type="button">Copy</button></div>
+<pre id="src2">def length_of_longest_substring(s):
+    last_seen = {}   # character -&gt; last index seen
+    left = 0
+    best = 0
+    for right, char in enumerate(s):
+        # Repeat inside the window: jump left past it
+        if char in last_seen and last_seen[char] &gt;= left:
+            left = last_seen[char] + 1
+        last_seen[char] = right
+        best = max(best, right - left + 1)
+    return best</pre>
+</div>
+<div class="tests" aria-label="Test results">
+<div>"abcabcbb"<b>3</b>normal</div>
+<div>"pwwkew"<b>3</b>normal</div>
+<div>""<b>0</b>edge: empty</div>
+<div>"bbbbb"<b>1</b>edge: one letter</div>
+<div>"abba"<b>2</b>challenging</div>
+<div>"dvdf"<b>3</b>challenging</div>
+</div>
+</div>
+</div>
 </div>
 </section>
 
@@ -182,7 +233,7 @@ nav .links a:hover{color:var(--emd)}
 <div class="wrap">
 <h2>More projects</h2>
 <div class="grid">
-<article class="proj"><span class="meta">PostgreSQL · joins, CTEs, window functions</span><h3>Sales analysis in SQL</h3><div class="big">96.5%</div><p>Modeled $29.4M in sales and found that bikes made up 96.5% of revenue, a concentration risk. Segmented 18,484 customers on spend and tenure to pinpoint 1,653 VIP customers for retention.</p></article>
+<article class="proj"><span class="meta">PostgreSQL · joins, CTEs, window functions</span><h3>Sales analysis in SQL</h3><div class="big">96.5%</div><p>Modeled $29.4M in sales and found that bikes made up 96.5% of revenue, a concentration risk. Segmented 18,484 customers on spend and tenure to pinpoint 1,653 VIP customers for retention.</p><a href="https://github.com/AlishaKhatri/Postgre_sql_sales_analysis" style="font-weight:700;margin-top:auto">View the GitHub repository</a></article>
 <article class="proj"><span class="meta">Python, FRED and BLS data, Claude AI</span><h3>Regional Economic Index</h3><div class="big">6 states</div><p>Research fellowship building a monthly gauge of economic health for the Dean, integrating 8+ public data sources with an automated monthly refresh and regression QA checks on a 500+ company subindex.</p></article>
 <article class="proj"><span class="meta">KEYENCE RPA · NetSuite Analytics</span><h3>Pricing process automation</h3><div class="big">6h → 1h</div><p>At Life Wear Technologies, automated a pricing process with RPA, reclaiming 130+ hours a year for 3 sales reps, and refined 5 NetSuite dashboards for revenue and profitability.</p></article>
 <article class="proj"><span class="meta">Claude, Copilot, Excel</span><h3>UN document review tracker</h3><div class="big">780+ docs</div><p>At the UN Office of Internal Oversight Services, partnered with a 4-person team on an AI-assisted tracker that saved 2 weeks of review and was adopted by the team.</p></article>
@@ -235,7 +286,7 @@ footer{padding:18px max(5vw,16px);font-size:14px;color:var(--soft);text-align:ce
 <section class="band contact" id="contact">
 <div class="wrap">
 <div><h2>Let's talk</h2><p>Email: alishakhatriny@gmail.com · Ashland, Ohio</p></div>
-<div class="row"><a class="btn main" href="mailto:alishakhatriny@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a><a class="btn" href="https://leetcode.com/playground/4SDAYsUw">Final project code</a></div>
+<div class="row"><a class="btn main" href="mailto:alishakhatriny@gmail.com">Email me</a><a class="btn" href="https://www.linkedin.com/in/alishakhatri12">LinkedIn</a><a class="btn" href="https://github.com/AlishaKhatri">GitHub</a><a class="btn" href="https://leetcode.com/playground/4SDAYsUw">Delivery Route code</a><a class="btn" href="https://leetcode.com/playground/7YPfubPf">Substring code</a></div>
 </div>
 </section>
 <footer>Alisha Khatri · B.S. Data Analytics, Walsh University, Dec 2026</footer>
@@ -247,7 +298,7 @@ const skills=[
 ["Python libraries",["pandas","scikit-learn","Prophet"]],
 ["Data & BI",["Power BI","Tableau","Excel","NetSuite Analytics","Qualtrics"]],
 ["AI & automation",["Claude","Copilot","LLMs","KEYENCE RPA"]],
-["Methods",["Algorithms & data structures","Greedy & dynamic programming","Regression","Time-series forecasting"]],
+["Methods",["Hash maps, stacks, queues, trees, graphs & heaps","Sliding window & two pointers","Greedy & dynamic programming","Regression","Time-series forecasting"]],
 ["Ways of working",["Agile","Scrum","Notion"]]
 ];
 document.getElementById('skillList').innerHTML=skills.map(([h,l])=>`<div><h3>${h}</h3><ul>${l.map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('');
@@ -260,8 +311,7 @@ const jobs=[
 ["Massillon Museum","Data Analyst / Grant Reporting Intern · Jan–May 2025","Cut grant reporting time 30% with an interactive Excel dashboard."]
 ];
 document.getElementById('jobs').innerHTML=jobs.map(([o,r,d])=>`<div class="job"><b>${o}</b><span>${r}</span><p>${d}</p></div>`).join('');
-const btn=document.getElementById('copy');
-btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('src').textContent);btn.textContent='Copied'}catch(e){btn.textContent='Select and copy'}setTimeout(()=>btn.textContent='Copy',1800)});
+for(const [b,p] of [['copy','src'],['copy2','src2']]){const btn=document.getElementById(b);btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById(p).textContent);btn.textContent='Copied'}catch(e){btn.textContent='Select and copy'}setTimeout(()=>btn.textContent='Copy',1800)})}
 }
 </script>
 </body>
